@@ -1,0 +1,34 @@
+name: Update anime lists
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["build.py", "covers/**", ".github/workflows/update.yml"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      # GitHub pauses schedules in quiet public repos, so leave a small note once a month.
+      - name: Keep the schedule awake
+        run: |
+          date +%Y-%m > last-refresh.txt
+          git add last-refresh.txt
+          git diff --cached --quiet || (git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Monthly refresh note" && git push)
