@@ -179,9 +179,17 @@ def build(shows, dubinfo, idlist):
     if len(shows) < 1500 or len(dubbed) < 3000 or len(ids) < 10000:
         sys.exit(f"Data looks incomplete ({len(shows)} shows, {len(dubbed)} dubs, {len(ids)} IDs). Keeping the old lists.")
     series_dub = set()
+    by_id = {m["id"]: m for m in shows}
     for m in shows:
         m["_type"] = "movie" if m["format"] == "MOVIE" else "series"
         m["_id"], m["_dub"] = show_id(m, ids), m["idMal"] in dubbed
+    for m in shows:                           # new seasons without a full ID borrow the main show's
+        if m["_type"] == "series" and m["_id"].startswith(("mal:", "anilist:")):
+            for e in (m.get("relations") or {}).get("edges") or []:
+                p = by_id.get(e["node"]["id"])
+                if e["relationType"] == "PREQUEL" and p and p["_type"] == "series" and not p["_id"].startswith(("mal:", "anilist:")):
+                    m["_id"] = p["_id"]; break
+    for m in shows:
         if m["_dub"]: series_dub.add((m["_type"], m["_id"]))
 
     shutil.rmtree(OUT, ignore_errors=True)
