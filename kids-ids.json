@@ -1,0 +1,947 @@
+{
+ "movie|A Charlie Brown Christmas|1965": {
+  "id": "tt0059026",
+  "info": "1965",
+  "name": "A Charlie Brown Christmas"
+ },
+ "movie|A Shaun the Sheep Movie: Farmageddon|2019": {
+  "id": "tt6193408",
+  "info": "2019",
+  "name": "A Shaun the Sheep Movie: Farmageddon"
+ },
+ "movie|Aladdin|1992": {
+  "id": "tt0103639",
+  "info": "1992",
+  "name": "Aladdin"
+ },
+ "movie|Arthur Christmas|2011": {
+  "id": "tt1430607",
+  "info": "2011",
+  "name": "Arthur Christmas"
+ },
+ "movie|Babe|1995": {
+  "id": "tt0112431",
+  "info": "1995",
+  "name": "Babe"
+ },
+ "movie|Beauty and the Beast|1991": {
+  "id": "tt0101414",
+  "info": "1991",
+  "name": "Beauty and the Beast"
+ },
+ "movie|Charlie and the Chocolate Factory|2005": {
+  "id": "tt0367594",
+  "info": "2005",
+  "name": "Charlie and the Chocolate Factory"
+ },
+ "movie|Chicken Run|2000": {
+  "id": "tt0120630",
+  "info": "2000",
+  "name": "Chicken Run"
+ },
+ "movie|Cloudy with a Chance of Meatballs|2009": {
+  "id": "tt0844471",
+  "info": "2009",
+  "name": "Cloudy with a Chance of Meatballs"
+ },
+ "movie|Coco|2017": {
+  "id": "tt2380307",
+  "info": "2017",
+  "name": "Coco"
+ },
+ "movie|Despicable Me 2|2013": {
+  "id": "tt1690953",
+  "info": "2013",
+  "name": "Despicable Me 2"
+ },
+ "movie|Despicable Me|2010": {
+  "id": "tt1323594",
+  "info": "2010",
+  "name": "Despicable Me"
+ },
+ "movie|Dora and the Lost City of Gold|2019": {
+  "id": "tt7547410",
+  "info": "2019",
+  "name": "Dora and the Lost City of Gold"
+ },
+ "movie|Early Man|2018": {
+  "id": "tt4701724",
+  "info": "2018",
+  "name": "Early Man"
+ },
+ "movie|Elf|2003": {
+  "id": "tt0319343",
+  "info": "2003",
+  "name": "Elf"
+ },
+ "movie|Encanto|2021": {
+  "id": "tt2953050",
+  "info": "2021",
+  "name": "Encanto"
+ },
+ "movie|Enchanted|2007": {
+  "id": "tt0461770",
+  "info": "2007",
+  "name": "Enchanted"
+ },
+ "movie|Finding Dory|2016": {
+  "id": "tt2277860",
+  "info": "2016",
+  "name": "Finding Dory"
+ },
+ "movie|Finding Nemo|2003": {
+  "id": "tt0266543",
+  "info": "2003",
+  "name": "Finding Nemo"
+ },
+ "movie|Frozen II|2019": {
+  "id": "tt4520988",
+  "info": "2019",
+  "name": "Frozen II"
+ },
+ "movie|Frozen|2013": {
+  "id": "tt2294629",
+  "info": "2013",
+  "name": "Frozen"
+ },
+ "movie|Home Alone|1990": {
+  "id": "tt0099785",
+  "info": "1990",
+  "name": "Home Alone"
+ },
+ "movie|How to Train Your Dragon 2|2014": {
+  "id": "tt1646971",
+  "info": "2014",
+  "name": "How to Train Your Dragon 2"
+ },
+ "movie|How to Train Your Dragon|2010": {
+  "id": "tt0892769",
+  "info": "2010",
+  "name": "How to Train Your Dragon"
+ },
+ "movie|Inside Out 2|2024": {
+  "id": "tt22022452",
+  "info": "2024",
+  "name": "Inside Out 2"
+ },
+ "movie|Inside Out|2015": {
+  "id": "tt2096673",
+  "info": "2015",
+  "name": "Inside Out"
+ },
+ "movie|Kiki's Delivery Service|1989": {
+  "id": "tt0097814",
+  "info": "1989",
+  "name": "Kiki's Delivery Service"
+ },
+ "movie|Klaus|2019": {
+  "id": "tt4729430",
+  "info": "2019",
+  "name": "Klaus"
+ },
+ "movie|Kung Fu Panda|2008": {
+  "id": "tt0441773",
+  "info": "2008",
+  "name": "Kung Fu Panda"
+ },
+ "movie|Lilo & Stitch|2002": {
+  "id": "tt0275847",
+  "info": "2002",
+  "name": "Lilo & Stitch"
+ },
+ "movie|Luca|2021": {
+  "id": "tt12801262",
+  "info": "2021",
+  "name": "Luca"
+ },
+ "movie|Madagascar|2005": {
+  "id": "tt0351283",
+  "info": "2005",
+  "name": "Madagascar"
+ },
+ "movie|Mary Poppins|1964": {
+  "id": "tt0058331",
+  "info": "1964",
+  "name": "Mary Poppins"
+ },
+ "movie|Matilda|1996": {
+  "id": "tt0117008",
+  "info": "1996",
+  "name": "Matilda"
+ },
+ "movie|Megamind|2010": {
+  "id": "tt1001526",
+  "info": "2010",
+  "name": "Megamind"
+ },
+ "movie|Minions|2015": {
+  "id": "tt2293640",
+  "info": "2015",
+  "name": "Minions"
+ },
+ "movie|Moana 2|2024": {
+  "id": "tt13622970",
+  "info": "2024",
+  "name": "Moana 2"
+ },
+ "movie|Moana|2016": {
+  "id": "tt3521164",
+  "info": "2016",
+  "name": "Moana"
+ },
+ "movie|Monsters University|2013": {
+  "id": "tt1453405",
+  "info": "2013",
+  "name": "Monsters University"
+ },
+ "movie|Monsters, Inc.|2001": {
+  "id": "tt0198781",
+  "info": "2001",
+  "name": "Monsters, Inc."
+ },
+ "movie|My Neighbor Totoro|1988": {
+  "id": "tt0096283",
+  "info": "1988",
+  "name": "My Neighbor Totoro"
+ },
+ "movie|Nanny McPhee|2005": {
+  "id": "tt0396752",
+  "info": "2005",
+  "name": "Nanny McPhee"
+ },
+ "movie|Nativity!|2009": {
+  "id": "tt1242447",
+  "info": "2009",
+  "name": "Nativity!"
+ },
+ "movie|Night at the Museum|2006": {
+  "id": "tt0477347",
+  "info": "2006",
+  "name": "Night at the Museum"
+ },
+ "movie|Paddington 2|2017": {
+  "id": "tt4468740",
+  "info": "2017",
+  "name": "Paddington 2"
+ },
+ "movie|Paddington|2014": {
+  "id": "tt1109624",
+  "info": "2014",
+  "name": "Paddington"
+ },
+ "movie|Peter Rabbit|2018": {
+  "id": "tt5117670",
+  "info": "2018",
+  "name": "Peter Rabbit"
+ },
+ "movie|Ponyo|2008": {
+  "id": "tt0876563",
+  "info": "2008",
+  "name": "Ponyo"
+ },
+ "movie|Puss in Boots|2011": {
+  "id": "tt0448694",
+  "info": "2011",
+  "name": "Puss in Boots"
+ },
+ "movie|Ratatouille|2007": {
+  "id": "tt0382932",
+  "info": "2007",
+  "name": "Ratatouille"
+ },
+ "movie|Robin Hood|1973": {
+  "id": "tt0070608",
+  "info": "1973",
+  "name": "Robin Hood"
+ },
+ "movie|Shaun the Sheep Movie|2015": {
+  "id": "tt2872750",
+  "info": "2015",
+  "name": "Shaun the Sheep Movie"
+ },
+ "movie|Shrek 2|2004": {
+  "id": "tt0298148",
+  "info": "2004",
+  "name": "Shrek 2"
+ },
+ "movie|Shrek|2001": {
+  "id": "tt0126029",
+  "info": "2001",
+  "name": "Shrek"
+ },
+ "movie|Sing 2|2021": {
+  "id": "tt6467266",
+  "info": "2021",
+  "name": "Sing 2"
+ },
+ "movie|Sing|2016": {
+  "id": "tt3470600",
+  "info": "2016",
+  "name": "Sing"
+ },
+ "movie|Song of the Sea|2014": {
+  "id": "tt1865505",
+  "info": "2014",
+  "name": "Song of the Sea"
+ },
+ "movie|Stick Man|2015": {
+  "id": "tt5095510",
+  "info": "2015",
+  "name": "Stick Man"
+ },
+ "movie|Stuart Little|1999": {
+  "id": "tt0164912",
+  "info": "1999",
+  "name": "Stuart Little"
+ },
+ "movie|Tangled|2010": {
+  "id": "tt0398286",
+  "info": "2010",
+  "name": "Tangled"
+ },
+ "movie|That Christmas|2024": {
+  "id": "tt14855468",
+  "info": "2024",
+  "name": "That Christmas"
+ },
+ "movie|The Aristocats|1970": {
+  "id": "tt0065421",
+  "info": "1970",
+  "name": "The Aristocats"
+ },
+ "movie|The Boss Baby|2017": {
+  "id": "tt3874544",
+  "info": "2017",
+  "name": "The Boss Baby"
+ },
+ "movie|The Cat Returns|2002": {
+  "id": "tt0347618",
+  "info": "2002",
+  "name": "The Cat Returns"
+ },
+ "movie|The Grinch|2018": {
+  "id": "tt2709692",
+  "info": "2018",
+  "name": "The Grinch"
+ },
+ "movie|The Gruffalo|2009": {
+  "id": "tt1461418",
+  "info": "2009",
+  "name": "The Gruffalo"
+ },
+ "movie|The Incredibles|2004": {
+  "id": "tt0317705",
+  "info": "2004",
+  "name": "The Incredibles"
+ },
+ "movie|The Jungle Book|1967": {
+  "id": "tt0061852",
+  "info": "1967",
+  "name": "The Jungle Book"
+ },
+ "movie|The Lego Movie|2014": {
+  "id": "tt1490017",
+  "info": "2014",
+  "name": "The Lego Movie"
+ },
+ "movie|The Lion King|1994": {
+  "id": "tt0110357",
+  "info": "1994",
+  "name": "The Lion King"
+ },
+ "movie|The Little Mermaid|1989": {
+  "id": "tt0097757",
+  "info": "1989",
+  "name": "The Little Mermaid"
+ },
+ "movie|The Muppet Christmas Carol|1992": {
+  "id": "tt0104940",
+  "info": "1992",
+  "name": "The Muppet Christmas Carol"
+ },
+ "movie|The Parent Trap|1998": {
+  "id": "tt0120783",
+  "info": "1998",
+  "name": "The Parent Trap"
+ },
+ "movie|The Polar Express|2004": {
+  "id": "tt0338348",
+  "info": "2004",
+  "name": "The Polar Express"
+ },
+ "movie|The Princess and the Frog|2009": {
+  "id": "tt0780521",
+  "info": "2009",
+  "name": "The Princess and the Frog"
+ },
+ "movie|The Santa Clause|1994": {
+  "id": "tt0111070",
+  "info": "1994",
+  "name": "The Santa Clause"
+ },
+ "movie|The Secret Life of Pets|2016": {
+  "id": "tt2709768",
+  "info": "2016",
+  "name": "The Secret Life of Pets"
+ },
+ "movie|The Super Mario Bros. Movie|2023": {
+  "id": "tt6718170",
+  "info": "2023",
+  "name": "The Super Mario Bros. Movie"
+ },
+ "movie|Toy Story 2|1999": {
+  "id": "tt0120363",
+  "info": "1999",
+  "name": "Toy Story 2"
+ },
+ "movie|Toy Story 3|2010": {
+  "id": "tt0435761",
+  "info": "2010",
+  "name": "Toy Story 3"
+ },
+ "movie|Toy Story|1995": {
+  "id": "tt0114709",
+  "info": "1995",
+  "name": "Toy Story"
+ },
+ "movie|Trolls|2016": {
+  "id": "tt1679335",
+  "info": "2016",
+  "name": "Trolls"
+ },
+ "movie|Wonka|2023": {
+  "id": "tt6166392",
+  "info": "2023",
+  "name": "Wonka"
+ },
+ "movie|Zootopia|2016": {
+  "id": "tt2948356",
+  "info": "2016",
+  "name": "Zootopia"
+ },
+ "series|4 O'Clock Club|2012": {
+  "id": "tt2170687",
+  "info": "2012",
+  "name": "4 O'Clock Club"
+ },
+ "series|Andy's Wild Adventures|2012": {
+  "id": "tt3608544",
+  "info": "2012",
+  "name": "Andy's Wild Adventures"
+ },
+ "series|Art Attack|1990": {
+  "id": "tt0313033",
+  "info": "1990",
+  "name": "Art Attack"
+ },
+ "series|Art Ninja|2015": {
+  "id": "tt4394442",
+  "info": "2015",
+  "name": "Art Ninja"
+ },
+ "series|Arthur|1996": {
+  "id": "tt0169414",
+  "info": "1996",
+  "name": "Arthur"
+ },
+ "series|Ask the StoryBots|2016": {
+  "id": "tt5846856",
+  "info": "2016",
+  "name": "Ask the StoryBots"
+ },
+ "series|Avatar: The Last Airbender|2005": {
+  "id": "tt0417299",
+  "info": "2005",
+  "name": "Avatar: The Last Airbender"
+ },
+ "series|Bernard's Watch|1997": {
+  "id": "tt0171980",
+  "info": "1997",
+  "name": "Bernard's Watch"
+ },
+ "series|Big City Greens|2018": {
+  "id": "tt7165904",
+  "info": "2018",
+  "name": "Big City Greens"
+ },
+ "series|Blue Peter|1958": {
+  "id": "tt0051257",
+  "info": "1958",
+  "name": "Blue Peter"
+ },
+ "series|Blue Planet II|2017": {
+  "id": "tt6769208",
+  "info": "2017",
+  "name": "Blue Planet II"
+ },
+ "series|Bluey|2018": {
+  "id": "tt7678620",
+  "info": "2018",
+  "name": "Bluey"
+ },
+ "series|Brainchild|2018": {
+  "id": "tt9203042",
+  "info": "2018",
+  "name": "Brainchild"
+ },
+ "series|Carmen Sandiego|2019": {
+  "id": "tt7042146",
+  "info": "2019",
+  "name": "Carmen Sandiego"
+ },
+ "series|Chip 'n' Dale Rescue Rangers|1989": {
+  "id": "tt0096557",
+  "info": "1989",
+  "name": "Chip 'n' Dale Rescue Rangers"
+ },
+ "series|ChuckleVision|1987": {
+  "id": "tt0291596",
+  "info": "1987",
+  "name": "ChuckleVision"
+ },
+ "series|Craig of the Creek|2018": {
+  "id": "tt7713450",
+  "info": "2017",
+  "name": "Craig of the Creek"
+ },
+ "series|Danger Mouse|1981": {
+  "id": "tt0081848",
+  "info": "1981",
+  "name": "Danger Mouse"
+ },
+ "series|Danger Mouse|2015": {
+  "id": "tt4196822",
+  "info": "2015",
+  "name": "Danger Mouse"
+ },
+ "series|Dani's House|2008": {
+  "id": "tt1198825",
+  "info": "2008",
+  "name": "Dani's House"
+ },
+ "series|Deadly 60|2009": {
+  "id": "tt1692560",
+  "info": "2009",
+  "name": "Deadly 60"
+ },
+ "series|Dennis & Gnasher: Unleashed!|2017": {
+  "id": "tt7081512",
+  "info": "2017",
+  "name": "Dennis & Gnasher: Unleashed!"
+ },
+ "series|Dennis the Menace|1996": {
+  "id": "tt0470645",
+  "info": "1996",
+  "name": "Dennis the Menace"
+ },
+ "series|Dexter's Laboratory|1996": {
+  "id": "tt0115157",
+  "info": "1996",
+  "name": "Dexter's Laboratory"
+ },
+ "series|Dick & Dom in da Bungalow|2002": {
+  "id": "tt0398451",
+  "info": "2002",
+  "name": "Dick and Dom in da Bungalow"
+ },
+ "series|Doug|1991": {
+  "id": "tt0101084",
+  "info": "1991",
+  "name": "Doug"
+ },
+ "series|DuckTales|1987": {
+  "id": "tt0092345",
+  "info": "1987",
+  "name": "DuckTales"
+ },
+ "series|DuckTales|2017": {
+  "id": "tt5531466",
+  "info": "2017",
+  "name": "DuckTales"
+ },
+ "series|Elena of Avalor|2016": {
+  "id": "tt4549142",
+  "info": "2016",
+  "name": "Elena of Avalor"
+ },
+ "series|Emily's Wonder Lab|2020": {
+  "id": "tt10687464",
+  "info": "2020",
+  "name": "Emily's Wonder Lab"
+ },
+ "series|Gabby's Dollhouse|2021": {
+  "id": "tt9165438",
+  "info": "2021",
+  "name": "Gabby's Dollhouse"
+ },
+ "series|H2O: Just Add Water|2006": {
+  "id": "tt0491603",
+  "info": "2006",
+  "name": "H2O: Just Add Water"
+ },
+ "series|Hetty Feather|2015": {
+  "id": "tt4670954",
+  "info": "2015",
+  "name": "Hetty Feather"
+ },
+ "series|Hey Arnold!|1996": {
+  "id": "tt0115200",
+  "info": "1996",
+  "name": "Hey Arnold!"
+ },
+ "series|Hey Duggee|2014": {
+  "id": "tt4291050",
+  "info": "2014",
+  "name": "Hey Duggee"
+ },
+ "series|Hilda|2018": {
+  "id": "tt6385540",
+  "info": "2018",
+  "name": "Hilda"
+ },
+ "series|Horrible Histories|2009": {
+  "id": "tt1400819",
+  "info": "2009",
+  "name": "Horrible Histories"
+ },
+ "series|Inspector Gadget|1983": {
+  "id": "tt0085033",
+  "info": "1983",
+  "name": "Inspector Gadget"
+ },
+ "series|Junior Bake Off|2011": {
+  "id": "tt2131864",
+  "info": "2011",
+  "name": "Junior Bake Off"
+ },
+ "series|Kim Possible|2002": {
+  "id": "tt0278866",
+  "info": "2002",
+  "name": "Kim Possible"
+ },
+ "series|LEGO Friends: The Next Chapter|2023": {
+  "id": "tt27579863",
+  "info": "2023",
+  "name": "Lego Friends: The Next Chapter"
+ },
+ "series|Lizzie McGuire|2001": {
+  "id": "tt0273366",
+  "info": "2001",
+  "name": "Lizzie McGuire"
+ },
+ "series|M.I. High|2007": {
+  "id": "tt0943690",
+  "info": "2007",
+  "name": "M.I.High"
+ },
+ "series|Malory Towers|2020": {
+  "id": "tt11129816",
+  "info": "2020",
+  "name": "Malory Towers"
+ },
+ "series|Meerkat Manor|2005": {
+  "id": "tt0765725",
+  "info": "2005",
+  "name": "Meerkat Manor"
+ },
+ "series|Miraculous: Tales of Ladybug & Cat Noir|2015": {
+  "id": "tt2580046",
+  "info": "2015",
+  "name": "Miraculous: Tales of Ladybug & Cat Noir"
+ },
+ "series|Mister Maker|2007": {
+  "id": "tt1806402",
+  "info": "2007",
+  "name": "Mister Maker"
+ },
+ "series|Moominvalley|2019": {
+  "id": "tt6921882",
+  "info": "2019",
+  "name": "Moominvalley"
+ },
+ "series|My Little Pony: Friendship Is Magic|2010": {
+  "id": "tt1751105",
+  "info": "2010",
+  "name": "My Little Pony: Friendship Is Magic"
+ },
+ "series|My Parents Are Aliens|1999": {
+  "id": "tt0284335",
+  "info": "1999",
+  "name": "My Parents Are Aliens"
+ },
+ "series|Nina and the Neurons|2007": {
+  "id": "tt1066866",
+  "info": "2007",
+  "name": "Nina and the Neurons"
+ },
+ "series|Numberblocks|2017": {
+  "id": "tt7978538",
+  "info": "2017",
+  "name": "Numberblocks"
+ },
+ "series|Octonauts|2010": {
+  "id": "tt1710177",
+  "info": "2010",
+  "name": "The Octonauts"
+ },
+ "series|Odd Squad|2014": {
+  "id": "tt3900614",
+  "info": "2014",
+  "name": "Odd Squad"
+ },
+ "series|Operation Ouch!|2012": {
+  "id": "tt4401960",
+  "info": "2012",
+  "name": "Operation Ouch"
+ },
+ "series|PAW Patrol|2013": {
+  "id": "tt3121722",
+  "info": "2013",
+  "name": "PAW Patrol"
+ },
+ "series|Peppa Pig|2004": {
+  "id": "tt0426769",
+  "info": "2004",
+  "name": "Peppa Pig"
+ },
+ "series|Phineas and Ferb|2007": {
+  "id": "tt0852863",
+  "info": "2007",
+  "name": "Phineas and Ferb"
+ },
+ "series|Pip Ahoy!|2014": {
+  "id": "tt3796970",
+  "info": "2014",
+  "name": "Pip Ahoy!"
+ },
+ "series|Pip and Posy|2021": {
+  "id": "tt14584834",
+  "info": "2021",
+  "name": "Pip and Posy"
+ },
+ "series|Planet Earth|2006": {
+  "id": "tt0795176",
+  "info": "2006",
+  "name": "Planet Earth"
+ },
+ "series|Pokémon|1997": {
+  "id": "tt0168366",
+  "info": "1997",
+  "name": "Pokémon"
+ },
+ "series|Puppy Dog Pals|2017": {
+  "id": "tt6688750",
+  "info": "2017",
+  "name": "Puppy Dog Pals"
+ },
+ "series|Raven|2002": {
+  "id": "tt1197596",
+  "info": "2002",
+  "name": "Raven"
+ },
+ "series|Recess|1997": {
+  "id": "tt0126170",
+  "info": "1997",
+  "name": "Recess"
+ },
+ "series|Rugrats|1991": {
+  "id": "tt0101188",
+  "info": "1991",
+  "name": "Rugrats"
+ },
+ "series|Sabrina: The Animated Series|1999": {
+  "id": "tt0172052",
+  "info": "1999",
+  "name": "Sabrina: The Animated Series"
+ },
+ "series|Scooby Doo, Where Are You!|1969": {
+  "id": "tt0063950",
+  "info": "1969",
+  "name": "Scooby Doo, Where Are You!"
+ },
+ "series|Shaun the Sheep|2007": {
+  "id": "tt0983983",
+  "info": "2007",
+  "name": "Shaun the Sheep"
+ },
+ "series|She-Ra and the Princesses of Power|2018": {
+  "id": "tt7745956",
+  "info": "2018",
+  "name": "She-Ra and the Princesses of Power"
+ },
+ "series|Sofia the First|2012": {
+  "id": "tt2136138",
+  "info": "2012",
+  "name": "Sofia the First"
+ },
+ "series|Sonic the Hedgehog|1993": {
+  "id": "tt0106140",
+  "info": "1993",
+  "name": "Sonic the Hedgehog"
+ },
+ "series|Spirit Riding Free|2017": {
+  "id": "tt6710836",
+  "info": "2017",
+  "name": "Spirit Riding Free"
+ },
+ "series|SpongeBob SquarePants|1999": {
+  "id": "tt0206512",
+  "info": "1999",
+  "name": "SpongeBob SquarePants"
+ },
+ "series|That's So Raven|2003": {
+  "id": "tt0300865",
+  "info": "2003",
+  "name": "That's So Raven"
+ },
+ "series|The Amazing World of Gumball|2011": {
+  "id": "tt1942683",
+  "info": "2011",
+  "name": "The Amazing World of Gumball"
+ },
+ "series|The Basil Brush Show|2002": {
+  "id": "tt0354271",
+  "info": "2002",
+  "name": "The Basil Brush Show"
+ },
+ "series|The Deep|2015": {
+  "id": "tt4991910",
+  "info": "2015",
+  "name": "The Deep"
+ },
+ "series|The Demon Headmaster|1996": {
+  "id": "tt0194605",
+  "info": "1996",
+  "name": "The Demon Headmaster"
+ },
+ "series|The Dumping Ground|2013": {
+  "id": "tt2319282",
+  "info": "2013",
+  "name": "The Dumping Ground"
+ },
+ "series|The Loud House|2016": {
+  "id": "tt4859164",
+  "info": "2015",
+  "name": "The Loud House"
+ },
+ "series|The Magic School Bus Rides Again|2017": {
+  "id": "tt3869122",
+  "info": "2017",
+  "name": "The Magic School Bus Rides Again"
+ },
+ "series|The Magic School Bus|1994": {
+  "id": "tt0108847",
+  "info": "1994",
+  "name": "The Magic School Bus"
+ },
+ "series|The Next Step|2013": {
+  "id": "tt2374744",
+  "info": "2013",
+  "name": "The Next Step"
+ },
+ "series|The Pink Panther Show|1969": {
+  "id": "tt0063939",
+  "info": "1969",
+  "name": "The Pink Panther Show"
+ },
+ "series|The Powerpuff Girls|1998": {
+  "id": "tt0175058",
+  "info": "1998",
+  "name": "The Powerpuff Girls"
+ },
+ "series|The Queen's Nose|1995": {
+  "id": "tt0112133",
+  "info": "1995",
+  "name": "The Queen's Nose"
+ },
+ "series|The Sarah Jane Adventures|2007": {
+  "id": "tt0862620",
+  "info": "2007",
+  "name": "The Sarah Jane Adventures"
+ },
+ "series|The Story of Tracy Beaker|2002": {
+  "id": "tt0363378",
+  "info": "2002",
+  "name": "The Story of Tracy Beaker"
+ },
+ "series|The Wild Thornberrys|1998": {
+  "id": "tt0167743",
+  "info": "1998",
+  "name": "The Wild Thornberrys"
+ },
+ "series|The Worst Witch|1998": {
+  "id": "tt0179061",
+  "info": "1998",
+  "name": "The Worst Witch"
+ },
+ "series|The Worst Witch|2017": {
+  "id": "tt5721172",
+  "info": "2017",
+  "name": "The Worst Witch"
+ },
+ "series|The Zoo|2017": {
+  "id": "tt6440422",
+  "info": "2017",
+  "name": "The Zoo"
+ },
+ "series|Timmy Time|2009": {
+  "id": "tt1125758",
+  "info": "2009",
+  "name": "Timmy Time"
+ },
+ "series|Totally Spies!|2001": {
+  "id": "tt0283226",
+  "info": "2001",
+  "name": "Totally Spies!"
+ },
+ "series|Tracy Beaker Returns|2010": {
+  "id": "tt1535096",
+  "info": "2010",
+  "name": "Tracy Beaker Returns"
+ },
+ "series|Trollhunters: Tales of Arcadia|2016": {
+  "id": "tt1734135",
+  "info": "2016",
+  "name": "Trollhunters: Tales of Arcadia"
+ },
+ "series|Unicorn Academy|2023": {
+  "id": "tt27423738",
+  "info": "2023",
+  "name": "Unicorn Academy"
+ },
+ "series|Wallace & Gromit's Cracking Contraptions|2002": {
+  "id": "tt0339881",
+  "info": "2002",
+  "name": "Wallace & Gromit's Cracking Contraptions"
+ },
+ "series|We Bare Bears|2014": {
+  "id": "tt4839610",
+  "info": "2014",
+  "name": "We Bare Bears"
+ },
+ "series|What's New, Scooby-Doo?|2002": {
+  "id": "tt0306274",
+  "info": "2002",
+  "name": "What's New, Scooby-Doo?"
+ },
+ "series|Wild Kratts|2011": {
+  "id": "tt1807859",
+  "info": "2011",
+  "name": "Wild Kratts"
+ },
+ "series|Winx Club|2004": {
+  "id": "tt0421482",
+  "info": "2004",
+  "name": "Winx Club"
+ },
+ "series|Wolfblood|2012": {
+  "id": "tt2321596",
+  "info": "2012",
+  "name": "Wolfblood"
+ },
+ "series|Young Dracula|2006": {
+  "id": "tt0876219",
+  "info": "2006",
+  "name": "Young Dracula"
+ }
+}
