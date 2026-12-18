@@ -4,7 +4,9 @@
 Data: AniList (shows), MAL-Dubs (English dubs), Fribb/anime-lists (show IDs).
 Output: a folder of plain JSON files that GitHub Pages can host. No dependencies.
 """
-import datetime as dt, html, json, os, re, shutil, sys, time, urllib.error, urllib.request
+import datetime as dt, difflib, html, json, os, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
+
+import covers, kids
 
 OUT = "site"
 ADDON_ID = "community.anime.dubsplit"
@@ -193,11 +195,11 @@ def build(shows, dubinfo, idlist):
         if m["_dub"]: series_dub.add((m["_type"], m["_id"]))
 
     shutil.rmtree(OUT, ignore_errors=True)
-    catalogs, collections, report = [], [], []
+    catalogs, collections, report, art = [], [], [], []
     for key, title in SETS:
         folders = []
         for folder, fslug, tabs in plan():
-            sources = []
+            sources, showcase = [], []
             for tab, slug, typ, keep, order, whole in tabs:
                 cid, seen, items = f"{key}-{slug}", set(), []
                 for m in sorted((m for m in shows if m["_type"] == typ and keep(m)), key=order):
@@ -215,9 +217,10 @@ def build(shows, dubinfo, idlist):
                     for n in names: write(f"{root}/{n.format(skip)}.json", page)
                     if skip == 0: write(f"{root}.json", page); write(f"{root}/genre=All.json", page)
                 sources.append({"addonId": ADDON_ID, "type": typ, "catalogId": cid, "genre": "All"})
-                report.append((title, folder, tab, len(items)))
+                report.append((title, folder, tab, len(items))); showcase += items[:25]
             folders.append({"id": f"{key}-{fslug}", "title": folder, "tileShape": "LANDSCAPE", "hideTitle": True,
                             "coverImageUrl": f"{BASE}/covers/{key}-{fslug}.jpg", "catalogSources": sources})
+            art.append((f"{key}-{fslug}", folder, key, showcase))
         collections.append({"id": f"anime-{key}", "title": title, "pinToTop": False, "viewMode": "TABBED_GRID",
                             "showAllTab": False, "focusGlowEnabled": True, "folders": folders})
     write("manifest.json", {"id": ADDON_ID, "version": TODAY.strftime("1.%Y.%-m%d"), "name": "Anime: Dubbed & Subbed",
@@ -225,7 +228,7 @@ def build(shows, dubinfo, idlist):
         "resources": ["catalog"], "types": ["series", "movie"], "idPrefixes": ["tt", "tmdb:", "tvdb:", "mal:", "anilist:"],
         "catalogs": catalogs, "behaviorHints": {"configurable": False}})
     write("collections.json", collections)
-    if os.path.isdir("covers"): shutil.copytree("covers", f"{OUT}/covers")
+    covers.make(art, f"{OUT}/covers", TODAY)
     open(f"{OUT}/.nojekyll", "w").close()
     rows = "".join(f"<tr><td>{a}<td>{b}<td>{c}<td>{n}" for a, b, c, n in report)
     with open(f"{OUT}/index.html", "w", encoding="utf-8") as f:
@@ -236,5 +239,55 @@ Collections file: <a href=collections.json>collections.json</a></p><table><tr><t
 <p>Data from AniList, MAL-Dubs (AGPL-3.0) and Fribb/anime-lists.</p>""")
     return report
 
+# ---------------------------------------------------------------- family shelf
+KIDS_ID, KIDS_CACHE = "community.family.shelf", "kids-ids.json"
+plain = lambda t: re.sub(r"[^a-z0-9]+", "", t.lower().replace("&", "and").replace("é", "e").replace("pokemon:", "pokemon"))
+
+def find(title, year, typ, cache):
+    """Match a title and year to its IMDb ID. Unsure matches are left out, never guessed."""
+    key = f"{typ}|{title}|{year}"
+    if key not in cache:
+        url = f"https://v3-cinemeta.strem.io/catalog/{typ}/top/search={urllib.parse.quote(title, safe='')}.json"
+        best = None
+        for m in get_json(url, tries=3).get("metas") or []:
+            y = re.match(r"\d{4}", str(m.get("releaseInfo") or m.get("year") or ""))
+            gap = abs(int(y[0]) - year) if y else 9
+            like = difflib.SequenceMatcher(None, plain(title), plain(m["name"])).ratio()
+            if gap <= 1 and like >= .85 and (best is None or (like, -gap) > best[0]): best = ((like, -gap), m)
+        if not best: print(f"kids: NOT FOUND {title} ({year})"); return None
+        m = best[1]; cache[key] = {"id": m["id"], "name": m["name"], "info": m.get("releaseInfo")}
+        print(f"kids: {title} ({year}) -> {m['name']} {m.get('releaseInfo')} {m['id']}", flush=True); time.sleep(.4)
+    return cache[key]
+
+def build_kids():
+    cache = json.load(open(KIDS_CACHE)) if os.path.exists(KIDS_CACHE) else {}
+    catalogs, collections, art = [], [], []
+    for typ, cid, title, shelf in (("series", "family-tv", "TV Shows", kids.TV), ("movie", "family-films", "Films", kids.FILM)):
+        folders = []
+        for slug, (name, block) in shelf.items():
+            metas = []
+            for t, y in kids.entries(block):
+                try: hit = find(t, y, typ, cache)
+                except Exception as e: print(f"kids: skipped {t}: {e}"); continue
+                if hit and hit["id"] not in [m["id"] for m in metas]:
+                    metas.append({"id": hit["id"], "type": typ, "name": hit["name"], "posterShape": "poster",
+                                  "poster": f"https://images.metahub.space/poster/medium/{hit['id']}/img", "releaseInfo": hit["info"]})
+            c, page = f"kids-{slug}", {"metas": metas}
+            catalogs.append({"id": c, "type": typ, "name": name, "pageSize": PAGE, "showInHome": False,
+                             "extra": [{"name": "genre", "isRequired": True, "options": ["All"], "default": "All"}]})
+            for n in (f"{c}.json", f"{c}/genre=All.json"): write(f"kids/catalog/{typ}/{n}", page)
+            folders.append({"id": c, "title": name, "tileShape": "LANDSCAPE", "hideTitle": True, "coverImageUrl": f"{BASE}/covers/{c}.jpg",
+                            "catalogSources": [{"addonId": KIDS_ID, "type": typ, "catalogId": c, "genre": "All"}]})
+            art.append((c, name, "kids", metas)); print(f"kids: {name} {len(metas)}")
+        collections.append({"id": cid, "title": title, "pinToTop": True, "viewMode": "TABBED_GRID", "showAllTab": False,
+                            "focusGlowEnabled": True, "folders": folders})
+    write("kids/manifest.json", {"id": KIDS_ID, "version": TODAY.strftime("1.%Y.%-m%d"), "name": "Family Shelf",
+        "description": "Hand-picked family shows and films.", "resources": ["catalog"], "types": ["series", "movie"], "idPrefixes": ["tt"],
+        "catalogs": catalogs, "behaviorHints": {"configurable": False}})
+    write("kids/collections.json", collections)
+    covers.make(art, f"{OUT}/covers", TODAY)
+    json.dump(cache, open(KIDS_CACHE, "w"), indent=1, ensure_ascii=False, sort_keys=True)
+
 if __name__ == "__main__":
     for row in build(*download()): print("%-20s %-12s %-18s %4d" % row)
+    build_kids()

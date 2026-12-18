@@ -7,3 +7,5 @@ Two matching collections, **Anime - Dubbed** and **Anime - Subbed Only**, with t
 - To change folders or tabs: edit `plan()` in `build.py`.
 
 Data: [AniList](https://anilist.co), [MAL-Dubs](https://github.com/MAL-Dubs/MAL-Dubs) (AGPL-3.0), [Fribb/anime-lists](https://github.com/Fribb/anime-lists).
+
+Fonts: Poppins and Lilita One, both under the SIL Open Font License.

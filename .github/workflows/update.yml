@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["build.py", "covers/**", ".github/workflows/update.yml"]
+    paths: ["build.py", "covers.py", "kids.py", "fonts/**", ".github/workflows/update.yml"]
 permissions:
   contents: write
   pages: write
@@ -21,6 +21,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - run: pip install --quiet pillow
       - run: python3 build.py
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
@@ -30,5 +31,5 @@ jobs:
       - name: Keep the schedule awake
         run: |
           date +%Y-%m > last-refresh.txt
-          git add last-refresh.txt
-          git diff --cached --quiet || (git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Monthly refresh note" && git push)
+          git add last-refresh.txt kids-ids.json
+          git diff --cached --quiet || (git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh note" && git push)
