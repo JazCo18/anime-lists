@@ -1,4 +1,4 @@
-"""Hand-picked family-friendly shows and films. Nothing appears unless it is named here.
+"""Hand-picked family-friendly shows and films. These always come first in each folder; family.py adds more below them.
 Format: "Title|year". Year is the first year it aired or came out."""
 TV = {
  "cbbc": ("CBBC Favourites", """The Story of Tracy Beaker|2002;Tracy Beaker Returns|2010;The Dumping Ground|2013;Horrible Histories|2009;M.I. High|2007

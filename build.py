@@ -6,7 +6,7 @@ Output: a folder of plain JSON files that GitHub Pages can host. No dependencies
 """
 import datetime as dt, difflib, html, json, os, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 
-import covers, kids
+import covers, family, kids
 
 OUT = "site"
 ADDON_ID = "community.anime.dubsplit"
@@ -262,28 +262,51 @@ def find(title, year, typ, cache):
 def build_kids():
     cache = json.load(open(KIDS_CACHE)) if os.path.exists(KIDS_CACHE) else {}
     catalogs, collections, art = [], [], []
-    for typ, cid, title, shelf in (("series", "family-tv", "TV Shows", kids.TV), ("movie", "family-films", "Films", kids.FILM)):
-        folders = []
-        for slug, (name, block) in shelf.items():
-            metas = []
-            for t, y in kids.entries(block):
+    auto = family.Shelf(TODAY) if family.KEY else None
+    print("kids: automatic lists " + ("on" if auto else "off (no TMDB_KEY)"))
+
+    def add(c, title, tabs):
+        sources = []
+        for tab, cid, typ, metas in tabs:
+            catalogs.append({"id": cid, "type": typ, "name": tab, "pageSize": PAGE, "showInHome": False,
+                             "extra": [{"name": "genre", "isRequired": True, "options": ["All"], "default": "All"}, {"name": "skip"}]})
+            for skip in range(0, max(len(metas), 1) + PAGE, PAGE):      # ends on an empty page
+                page = {"metas": metas[skip:skip + PAGE]}
+                names = [f"{cid}/genre=All&skip={skip}.json", f"{cid}/skip={skip}&genre=All.json"] + ([f"{cid}.json", f"{cid}/genre=All.json"] if not skip else [])
+                for n in names: write(f"kids/catalog/{typ}/{n}", page)
+            sources.append({"addonId": KIDS_ID, "type": typ, "catalogId": cid, "genre": "All"})
+            print(f"kids: {title} / {tab} {len(metas)}")
+        art.append((c, title, "kids", [m for t in tabs for m in t[3]]))
+        return {"id": c, "title": title, "tileShape": "LANDSCAPE", "hideTitle": True, "coverImageUrl": f"{BASE}/covers/{c}.jpg", "catalogSources": sources}
+
+    def shelf(cid, title, folders):
+        collections.append({"id": cid, "title": title, "pinToTop": True, "viewMode": "TABBED_GRID", "showAllTab": False,
+                            "focusGlowEnabled": True, "folders": folders})
+
+    picked = {}
+    for typ, block in (("series", kids.TV), ("movie", kids.FILM)):
+        for slug, (name, text) in block.items():
+            metas = picked[slug] = []
+            for t, y in kids.entries(text):
                 try: hit = find(t, y, typ, cache)
                 except Exception as e: print(f"kids: skipped {t}: {e}"); continue
                 if hit and hit["id"] not in [m["id"] for m in metas]:
                     metas.append({"id": hit["id"], "type": typ, "name": hit["name"], "posterShape": "poster",
                                   "poster": f"https://images.metahub.space/poster/medium/{hit['id']}/img", "releaseInfo": hit["info"]})
-            c, page = f"kids-{slug}", {"metas": metas}
-            catalogs.append({"id": c, "type": typ, "name": name, "pageSize": PAGE, "showInHome": False,
-                             "extra": [{"name": "genre", "isRequired": True, "options": ["All"], "default": "All"}]})
-            for n in (f"{c}.json", f"{c}/genre=All.json"): write(f"kids/catalog/{typ}/{n}", page)
-            folders.append({"id": c, "title": name, "tileShape": "LANDSCAPE", "hideTitle": True, "coverImageUrl": f"{BASE}/covers/{c}.jpg",
-                            "catalogSources": [{"addonId": KIDS_ID, "type": typ, "catalogId": c, "genre": "All"}]})
-            art.append((c, name, "kids", metas)); print(f"kids: {name} {len(metas)}")
-        collections.append({"id": cid, "title": title, "pinToTop": True, "viewMode": "TABBED_GRID", "showAllTab": False,
-                            "focusGlowEnabled": True, "folders": folders})
+    if auto:
+        auto.learn_networks(sorted({m["id"] for s in kids.TV for m in picked[s]}))
+        for slug, metas in picked.items():
+            have = {m["id"] for m in metas}
+            metas += [m for m in auto.extra(slug) if m["id"] not in have]
+    for typ, cid, title, block in (("series", "family-tv", "TV Shows", kids.TV), ("movie", "family-films", "Films", kids.FILM)):
+        shelf(cid, title, [add(f"kids-{s}", n, [(n, f"kids-{s}", typ, picked[s])]) for s, (n, _) in block.items()])
+    if auto:
+        shelf("family-channels", "Channels & Streaming", [add(f"kids-{k}", t, [(tab, f"kids-{k}-{typ}", typ, metas) for tab, typ, metas in tabs])
+                                                          for k, t, tabs in auto.channels()])
+        print(f"kids: {len(auto.seen)} checked, {auto.dropped} left out")
     write("kids/manifest.json", {"id": KIDS_ID, "version": TODAY.strftime("1.%Y.%-m%d"), "name": "Family Shelf",
-        "description": "Hand-picked family shows and films.", "resources": ["catalog"], "types": ["series", "movie"], "idPrefixes": ["tt"],
-        "catalogs": catalogs, "behaviorHints": {"configurable": False}})
+        "description": "Family shows and films, refreshed daily. This product uses the TMDB API but is not endorsed or certified by TMDB.",
+        "resources": ["catalog"], "types": ["series", "movie"], "idPrefixes": ["tt"], "catalogs": catalogs, "behaviorHints": {"configurable": False}})
     write("kids/collections.json", collections)
     covers.make(art, f"{OUT}/covers", TODAY)
     json.dump(cache, open(KIDS_CACHE, "w"), indent=1, ensure_ascii=False, sort_keys=True)
